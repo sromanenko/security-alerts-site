@@ -7,6 +7,7 @@
 Автор — Семён Романенко, Head of DevOps: https://security-alerts.ru/about/
 
 ## Выпуски
+- [HCSEC-2026-64: секреты из CI HashiCorp и посторонний доступ в HCP Terraform](https://security-alerts.ru/issue/3/): 2026-12-11; HCSEC-2026-64. Утечка секретов из CI HashiCorp и посторонний доступ в HCP Terraform: кого касается, насколько опасно и что сделать с ключами и провайдерами.
 - [nginx2root (CVE-2026-123007 и ещё четыре): пять ошибок памяти в nginx, найденных с помощью ИИ](https://security-alerts.ru/issue/2/): 2026-11-21; CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425. Пять уязвимостей nginx в HTTP/2, HTTP/3, resolver и почтовом прокси: кого касается, насколько опасно и что сделать.
 - [Java4Shell (CVE-2026-114938): Calif нашла уязвимость в OpenJDK с помощью ИИ-агента за час](https://security-alerts.ru/issue/1/): 2026-11-21; CVE-2026-114938. Heap buffer overflow в Base64-декодере OpenJDK на x86-64 с AVX-512 VBMI: кого касается, насколько опасно и что сделать сегодня.
 
